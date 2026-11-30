@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Elturan+%F0%9F%91%8B;Service+Process+Automation;QA+%7C+Incident+Management" alt="Hi there, I'm Elturan" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Kirill+%F0%9F%91%8B;Service+Process+Automation;QA+%7C+Incident+Management" alt="Hi there, I'm Elturan" />
 
 # Kirill Shevchenko
 
