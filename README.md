@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Elturan+%F0%9F%91%8B;Service+Process+Automation;QA+%7C+Incident+Management" alt="Hi there, I'm Elturan" />
 
-# Elturan Egemberdiev
+# Kirill Shevchenko
 
 *Head of Service Process Automation Department at MBank* · Bishkek, Kyrgyzstan 🇰🇬
 
