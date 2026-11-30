@@ -44,3 +44,23 @@
 | Project | Description | Stack |
 |---|---|---|
 | [Project name](https://github.com/YOUR_USERNAME/REPO) | Short description | Python |
+
+<table align="center">
+  <tr>
+    <td align="center" width="260">
+      <h3>✅</h3>
+      <a href="CHECKLIST_URL"><img src="https://img.shields.io/badge/Чек--лист-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Чек-лист" /></a>
+      <br /><sub>Пример чек-листа проверок</sub>
+    </td>
+    <td align="center" width="260">
+      <h3>🧪</h3>
+      <a href="TESTCASE_URL"><img src="https://img.shields.io/badge/Тест--кейс-0F9D8A?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Тест-кейс" /></a>
+      <br /><sub>Шаги, данные и ожидаемый результат</sub>
+    </td>
+    <td align="center" width="260">
+      <h3>📐</h3>
+      <a href="TESTDESIGN_URL"><img src="https://img.shields.io/badge/Тест--дизайн-4285F4?style=for-the-badge&logo=googledocs&logoColor=white" alt="Техники тест-дизайна" /></a>
+      <br /><sub>Документ с техниками тест-дизайна</sub>
+    </td>
+  </tr>
+</table>
